@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 enum Shape: string {
     case Tree = '#';
     case Ground = '.';
