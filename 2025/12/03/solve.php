@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-$input = file_get_contents('./input-day3');
+$input = file_get_contents(__DIR__ . '/input-day3');
 
 function findLargestDigit(string $bank): int {
     $largestDigit = -1;
@@ -38,4 +38,4 @@ foreach ($banks as $bank) {
     echo "\t new joltage = " . $totalJoltage . "\n";
 }
 
-echo $totalJoltage;
+echo $totalJoltage . "\n";

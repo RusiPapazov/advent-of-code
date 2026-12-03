@@ -1,1 +1,3 @@
-First time participating in https://adventofcode.com
+## Advent of Code
+
+https://adventofcode.com

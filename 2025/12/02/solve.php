@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-$input = file_get_contents('./input');
+$input = file_get_contents(__DIR__ . '/../01/input');
 
 $rows = explode("\n", $input);
 
@@ -25,4 +25,4 @@ foreach ($rows as $row) {
     }
 }
 
-echo $zeroesCount;
+echo $zeroesCount . "\n";
